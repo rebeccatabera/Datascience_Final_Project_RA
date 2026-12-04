@@ -20,7 +20,7 @@ Parking enforcement is one of the most common ways residents and visitors deal w
 ## Dataset
 
 - **Source:** Parking Violations Issued in September 2026, Open Data DC
-- **Link:** [Paste the link to the specific dataset page]
+- **Link:** https://opendata.dc.gov/datasets/52bcc739569546a7a6cea61ff7373831_8/explore
 - **Accessed:** November 30th, 2026 (last modified in the source system October 16, 2026)
 - **Coverage:** Tickets issued September 1–30, 2026
 - **Cleaned dataset:** 89,053 rows and 30 columns (no sampling, so this is every September citation)
