@@ -50,8 +50,7 @@ Note: ticket locations may be street-segment centroids, not exact addresses.
 | `Abera_Rebecca_FinalProject.html` | Rendered version of the notebook |
 | `rebecca_abera_final_project_clean.csv` | Cleaned dataset created by the notebook |
 | `Parking_Violations_Issued_in_September_2026.csv` | Raw dataset the notebook loads |
-| `Abera_Rebecca_Final_Project.pdf` | Final project report |
-| `Rebecca_Abera_FinalPresentation.pdf` | Presentation slides |
+| `Abera_Rebecca_Final_Project.pdf` | Presentation slides |
 
 
 ## Key Findings
