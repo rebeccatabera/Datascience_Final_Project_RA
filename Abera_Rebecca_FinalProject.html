@@ -10766,9 +10766,9 @@ Average non-holiday weekday: 3,857 citations | Labor Day (Sep 7): 119
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>EDA takeaways:</strong></p>
 <ul>
-<li>Fines are right-skewed and clustered at a few set amounts. The median fine is $45 and the mean is $57.13 (SD $45.46, IQR $30–$100).
-By the 1.5×IQR rule, everything above $205 is an outlier: 2,536 tickets (2.8%). These are not data errors. They are the legally
-higher-penalty violations: $250 for private property and disability spaces, and up to $1,000 for oversized vehicles. So I keep them.</li>
+<li>Fines are right-skewed and clustered at a few set amounts. The median fine is \$45 and the mean is \$57.13 (SD \$45.46, IQR \$30–\$100).
+By the 1.5×IQR rule, everything above \$205 is an outlier: 2,536 tickets (2.8%). These are not data errors. They are the legally
+higher-penalty violations: \$250 for private property and disability spaces, and up to \$1,000 for oversized vehicles. So I keep them.</li>
 <li>Citations are highly concentrated. Three categories (Meter &amp; Time Limits, No Parking/No Standing Signs, and Tags/Registration)
 account for 59% of all tickets. Just 5 of the 121 specific descriptions account for 49%.</li>
 <li>Time-of-day is strongly peaked. The Midday window (10:00–13:59) holds 36.8% of all citations, about 273 per hour per day,
@@ -11243,8 +11243,8 @@ if (outputEl) {{
 <p><strong>Interpretation:</strong> At the level of individual violations, <strong>"Fail to display a multispace meter receipt"</strong> is the most common ticket in DC (<strong>13,760</strong>,
 15.5% of all citations). It is followed by <strong>street-cleaning</strong> (9,320), <strong>failure to display current tags</strong> (8,196), and <strong>disobeying an official sign</strong> (7,739).
 The top 15 descriptions cover <strong>80%</strong> of all citations. The hover details add a cost dimension: "Failure to display current tags" has a
-**$100** fine, so even though it is only the 3rd most common, it generates the **largest total fines** in the chart (≈$820K, versus ≈$428K for the
-far more common meter-receipt ticket at ≈$31). AM and PM rush-hour violations and loading-zone violations are also $100 tickets.
+<strong>\$100</strong> fine, so even though it is only the 3rd most common, it generates the <strong>largest total fines</strong> in the chart (≈\$820K, versus ≈\$428K for the
+far more common meter-receipt ticket at ≈\$31). AM and PM rush-hour violations and loading-zone violations are also \$100 tickets.
 (The interactive chart lets readers check the exact share and dollar value for any bar.)</p>
 </div>
 </div>
@@ -11920,10 +11920,10 @@ Name: count, dtype: int64
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>What'd I Learn?
-September's citations carried <strong>$5.09 million** in fines, and only **$1.65 million (32.5%)</strong> had been paid when the file was published.
-<strong>Tags, Registration &amp; Inspection</strong> generated the most money (<strong>$1.27M**, a quarter of the total). It is not the most frequent category, but its typical fine is $100.
-<strong>Meter</strong> tickets are the most numerous but are cheap (average ≈$31), so they bring in less than half as much. Private-property and disability-space violations are rare
-but cost **$250</strong> each. Payment rates also differ: street-cleaning tickets are the most often paid (47%), while tag tickets (19%) and private-property
+September's citations carried <strong>\$5.09 million</strong> in fines, and only <strong>\$1.65 million (32.5%)</strong> had been paid when the file was published.
+<strong>Tags, Registration &amp; Inspection</strong> generated the most money (<strong>\$1.27M</strong>, a quarter of the total). It is not the most frequent category, but its typical fine is \$100.
+<strong>Meter</strong> tickets are the most numerous but are cheap (average ≈\$31), so they bring in less than half as much. Private-property and disability-space violations are rare
+but cost <strong>\$250</strong> each. Payment rates also differ: street-cleaning tickets are the most often paid (47%), while tag tickets (19%) and private-property
 tickets (11%) are paid least often, and private-property tickets are dismissed most often (9.7%). Most tickets (<strong>86,228</strong>, 97%) had no
 disposition yet. Among the 2,487 dismissals, the most common reason is <strong>"DISM MAKE MISMATCH"</strong> (1,493). The label suggests the vehicle make on the
 ticket did not match the registration record, which would be a data-entry problem rather than a judgment about the violation.</p>
@@ -12132,7 +12132,7 @@ tickets by paying meters and displaying the receipt, obeying posted no-parking/n
 in that single hour.</li>
 <li><strong>"When" depends on "what".</strong> The overall time curve is a mix of very different schedules (Viz 7). The 10 AM peak is mostly meters,
 street cleaning, and residential permits all being enforced at once. The 4 PM spike is rush-hour zones.</li>
-<li><strong>Frequency ≠ cost.</strong> Tag/registration violations bring in the most money ($1.27M) because of their $100 fine. Meter tickets are
+<li><strong>Frequency ≠ cost.</strong> Tag/registration violations bring in the most money (\$1.27M) because of their \$100 fine. Meter tickets are
 the most frequent but cheapest (Section 6.2).</li>
 <li><strong>The counts measure enforcement as much as behavior.</strong> One agency (DPW) wrote 94.5% of tickets, so the patterns largely reflect its
 deployment schedule (Section 6.1). The density map also shows tickets concentrated where metered, regulated curb space exists (Section 6.3).</li>
@@ -12144,7 +12144,7 @@ without street sweeping) cannot be studied with this file.</li>
 than where drivers break rules most.</li>
 <li><strong>Category grouping is my own.</strong> Mapping 121 descriptions into 14 categories involves judgment. A different grouping (for example, treating
 "Disobeying official sign" separately) would change the close ranking of the top two categories.</li>
-<li><strong>Missing or undocumented fields.</strong> Code P076 (1,579 tickets) has no description and a $0 fine. Its meaning is not documented in the file.
+<li><strong>Missing or undocumented fields.</strong> Code P076 (1,579 tickets) has no description and a \$0 fine. Its meaning is not documented in the file.
 The violation-type letters (P/V/T/M) are also not explained. Plate state and vehicle type are almost entirely blank.</li>
 <li><strong>Outcomes are incomplete.</strong> About 97% of tickets had no disposition yet, so payment and dismissal rates are early snapshots and will change.</li>
 <li><strong>Free-text locations</strong> are not standardized, which limits block-level analysis. 0.8% of tickets lack coordinates.</li>
